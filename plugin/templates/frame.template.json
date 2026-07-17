@@ -1,0 +1,39 @@
+{
+  "frameVersion": "0.1.0",
+  "installedAt": "{{DATE}}",
+  "project": {
+    "name": "{{PROJECT_NAME}}",
+    "type": "{{PROJECT_TYPE}}",
+    "hasFrontend": "{{HAS_FRONTEND}}",
+    "defaultBranch": "main"
+  },
+  "commands": {
+    "lint": "{{LINT_CMD}}",
+    "typecheck": "{{TYPECHECK_CMD}}",
+    "test": "{{TEST_CMD}}",
+    "testTargeted": "{{TEST_TARGETED_CMD}}",
+    "build": "{{BUILD_CMD}}"
+  },
+  "mergePolicy": {
+    "mode": "{{MERGE_MODE}}",
+    "modeOptions": ["solo-auto", "human-approval"],
+    "adminMergeAllowed": false,
+    "notes": "{{MERGE_NOTES}}"
+  },
+  "database": {
+    "provider": "{{DB_PROVIDER}}",
+    "prodRefs": [],
+    "migrationFlow": "{{MIGRATION_FLOW}}"
+  },
+  "guard": {
+    "denyPatterns": [],
+    "askPatterns": []
+  },
+  "fileSizeCaps": {
+    "codeLines": 1000,
+    "newModuleTargetLines": 500,
+    "claudeMdLines": 200,
+    "ruleFileLines": 120,
+    "exempt": ["generated files (e.g. lib/types.ts)", "lockfiles", "test fixtures"]
+  }
+}

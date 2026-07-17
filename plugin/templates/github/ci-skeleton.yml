@@ -1,0 +1,27 @@
+# frame CI skeleton — /frame:setup adapts commands from .claude/frame.json and
+# offers this only if the project has no CI workflow yet.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: '{{PACKAGE_MANAGER}}'
+      - run: {{INSTALL_CMD}}
+      - name: Lint
+        run: {{LINT_CMD}}
+      - name: Typecheck
+        run: {{TYPECHECK_CMD}}
+      - name: Test
+        run: {{TEST_CMD}}
+      - name: Build
+        run: {{BUILD_CMD}}

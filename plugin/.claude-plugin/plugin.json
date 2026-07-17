@@ -1,0 +1,11 @@
+{
+  "name": "frame",
+  "version": "0.1.0",
+  "description": "Project-quality framework: interactive /setup generates per-project CLAUDE.md + rule files, ships a destructive-command safety net, and provides /pr, /review, /review-merge workflow skills.",
+  "author": { "name": "Nikolai Bashkirov", "url": "https://github.com/BashkirovN" },
+  "homepage": "https://github.com/BashkirovN/claude-frame",
+  "repository": "https://github.com/BashkirovN/claude-frame",
+  "license": "MIT",
+  "keywords": ["workflow", "safety", "rules", "setup", "review", "pr"],
+  "hooks": "./hooks/hooks.json"
+}

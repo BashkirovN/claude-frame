@@ -1,0 +1,21 @@
+{
+  "name": "claude-frame",
+  "owner": {
+    "name": "Nikolai Bashkirov",
+    "url": "https://github.com/BashkirovN"
+  },
+  "metadata": {
+    "description": "A project-quality framework for Claude Code: rule templates, safety-net hooks, and workflow skills that an interactive /setup installs into any project.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "frame",
+      "source": "./plugin",
+      "description": "Interactive project setup, quality rules, hard safety net, and PR/review workflow skills.",
+      "version": "0.1.0",
+      "author": { "name": "Nikolai Bashkirov" },
+      "keywords": ["workflow", "safety", "rules", "setup", "review"]
+    }
+  ]
+}
